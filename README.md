@@ -1,6 +1,6 @@
 # TaskFlow Backend Project
 
-A simple task management backend built harnessing Node.js, Express, MongoDB, and JWT authentication.
+A task management backend built harnessing Node.js, Express, MongoDB, and JWT authentication.
 
 ## Features
 
